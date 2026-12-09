@@ -1,0 +1,37 @@
+erDiagram
+    USUARIO ||--o{ PEDIDO : "hace"
+    SEDE_ZONA ||--o{ PEDIDO : "sede despacha a zona"
+    PEDIDO ||--|{ DETALLE_PEDIDO : "contiene"
+    OFERTA_PLATO ||--o{ DETALLE_PEDIDO : "se pide en"
+    PROMOCION_PLATO |o--o{ DETALLE_PEDIDO : "descuenta"
+    PROMOCION_SEDE |o--o{ DETALLE_PEDIDO : "vale en la sede"
+
+    USUARIO { int id_usuario PK
+        string nombre
+        string email UK
+        string rol }
+    SEDE_ZONA { int id_sede PK,FK
+        int id_zona PK,FK
+        decimal costo_envio }
+    OFERTA_PLATO { int id_sede PK,FK
+        int id_plato PK,FK
+        decimal precio "vigente" }
+    PROMOCION_PLATO { int id_promocion PK,FK
+        int id_plato PK,FK }
+    PROMOCION_SEDE { int id_promocion PK,FK
+        int id_sede PK,FK }
+    PEDIDO { int id_pedido PK "NUEVO"
+        int id_usuario FK
+        int id_sede FK "FK compuesta a SEDE_ZONA"
+        int id_zona FK
+        timestamp fecha
+        string direccion_entrega
+        decimal costo_envio "histórico"
+        string estado }
+    DETALLE_PEDIDO { int id_pedido PK,FK "NUEVO"
+        int id_plato PK,FK
+        int id_sede FK "FK compuesta a OFERTA_PLATO"
+        int cantidad
+        decimal precio_unitario "histórico"
+        int id_promocion FK "NULL = sin promoción"
+        decimal descuento_unitario "histórico" }

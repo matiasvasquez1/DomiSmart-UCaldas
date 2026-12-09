@@ -1,0 +1,85 @@
+erDiagram
+    RESTAURANTE |o--o{ DOCUMENTO : "describe"
+    DOCUMENTO ||--o{ IMAGEN : "contiene"
+    PLATO |o--o{ IMAGEN : "aparece en"
+    IMAGEN ||--o{ IMAGEN_ETIQUETA : "tiene"
+    ETIQUETA ||--o{ IMAGEN_ETIQUETA : "marca"
+    DOCUMENTO ||--o{ EMBEDDINGS_TEXTO : "se fragmenta en"
+    IMAGEN ||--o{ EMBEDDINGS_IMAGEN : "se vectoriza en"
+    PREGUNTA ||--o{ QUERY_EMBEDDINGS : "MiniLM 384"
+    PREGUNTA ||--o{ QUERY_EMBEDDINGS_CLIP : "CLIP 512"
+    USUARIO ||--o{ CONSULTA : "realiza"
+    PREGUNTA ||--o{ CONSULTA : "se ejecuta en"
+    CONSULTA ||--o{ RESULTADO : "recupera"
+    EMBEDDINGS_TEXTO |o--o{ RESULTADO : "fragmento recuperado"
+    IMAGEN |o--o{ RESULTADO : "imagen recuperada"
+    CONSULTA ||--o| EVALUACION : "se evalua con"
+
+    RESTAURANTE { int id_restaurante PK }
+    PLATO { int id_plato PK
+        int id_restaurante FK }
+    USUARIO { int id_usuario PK }
+    DOCUMENTO { int id_doc PK
+        int id_restaurante FK "NULL = general"
+        string titulo
+        string tipo_documento
+        char idioma
+        date fecha
+        string fuente
+        string licencia
+        text contenido_texto }
+    IMAGEN { int id_img PK
+        int id_doc FK
+        int id_plato FK
+        int id_restaurante FK "mismo restaurante (NUEVO)"
+        string ruta_archivo UK
+        string autor_fuente
+        string licencia }
+    ETIQUETA { int id_etiqueta PK
+        string nombre UK }
+    IMAGEN_ETIQUETA { int id_img PK,FK
+        int id_etiqueta PK,FK }
+    EMBEDDINGS_TEXTO { int id_embedding PK
+        int id_doc FK
+        int chunk_id
+        string estrategia_chunking
+        text chunk_texto
+        int num_tokens
+        vector_384 vector_embedding
+        string modelo }
+    EMBEDDINGS_IMAGEN { int id_embedding PK
+        int id_img FK
+        vector_512 vector_embedding
+        string modelo }
+    PREGUNTA { int id_pregunta PK "NUEVO"
+        text texto UK
+        text respuesta_esperada "ground truth"
+        string tipo
+        bool es_conjunto_prueba }
+    QUERY_EMBEDDINGS { int id_qemb PK
+        int id_pregunta FK
+        vector_384 vector_embedding }
+    QUERY_EMBEDDINGS_CLIP { int id_qemb_clip PK
+        int id_pregunta FK
+        vector_512 vector_embedding }
+    CONSULTA { int id_consulta PK
+        int id_usuario FK
+        int id_pregunta FK
+        string estrategia_chunking
+        int k
+        string modelo_llm "NUEVO"
+        decimal temperatura "NUEVO"
+        text respuesta_generada }
+    RESULTADO { int id_resultado PK
+        int id_consulta FK
+        string estrategia_chunking FK
+        int id_chunk FK "XOR id_img (NUEVO)"
+        int id_img FK "XOR id_chunk"
+        int posicion
+        float score_similitud }
+    EVALUACION { int id_eval PK
+        int id_consulta FK,UK
+        float faithfulness
+        float answer_relevancy
+        float context_recall
+        string modelo_eval }
