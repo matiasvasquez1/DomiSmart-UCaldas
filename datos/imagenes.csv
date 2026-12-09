@@ -1,0 +1,26 @@
+archivo,restaurante,plato,clase_food101,descripcion,etiquetas
+hamburguesa_volcan_doble.jpg,Burger Volcán,Hamburguesa Volcán Doble,hamburger,Hamburguesa doble con queso fundido,hamburguesa;carne;queso
+burger_pollo_crispy.jpg,Burger Volcán,Burger de Pollo Crispy,hamburger,Hamburguesa de pollo apanado,hamburguesa;pollo;frito
+papas_volcan.jpg,Burger Volcán,Papas Volcán,french_fries,Papas a la francesa,papas;frito;vegetariano
+pizza_margarita.jpg,Pizzería Nonna Lucía,Pizza Margarita,pizza,"Pizza con tomate, mozzarella y albahaca",pizza;queso;vegetariano
+lasana_bolonesa.jpg,Pizzería Nonna Lucía,Lasaña Boloñesa,lasagna,Lasaña gratinada,pasta;carne;horneado
+espagueti_carbonara.jpg,Pizzería Nonna Lucía,Espagueti Carbonara,spaghetti_carbonara,Espagueti a la carbonara,pasta;huevo
+tiramisu.jpg,Pizzería Nonna Lucía,Tiramisú,tiramisu,Porción de tiramisú con cacao,postre;café
+arroz_frito_wok.jpg,Wok Bambú,Arroz Frito Wok,fried_rice,Arroz frito salteado al wok,arroz;asiático;camarón
+pad_thai.jpg,Wok Bambú,Pad Thai de Pollo,pad_thai,Fideos pad thai con maní,fideos;asiático;maní
+ramen_cerdo.jpg,Wok Bambú,Ramen de Cerdo,ramen,Tazón de ramen con huevo,sopa;fideos;asiático
+rollitos_primavera.jpg,Wok Bambú,Rollitos Primavera,spring_rolls,Rollitos primavera fritos,frito;asiático;vegetariano
+gyozas_cerdo.jpg,Wok Bambú,Gyozas de Cerdo,gyoza,Gyozas a la plancha,asiático;cerdo
+ensalada_cesar.jpg,Verde Vivo,Ensalada César con Pollo,caesar_salad,Ensalada César,ensalada;saludable;pollo
+bowl_falafel.jpg,Verde Vivo,Bowl de Quinoa y Falafel,falafel,Falafel de garbanzo,saludable;vegetariano
+wrap_hummus.jpg,Verde Vivo,Wrap de Hummus,hummus,Hummus de garbanzo,saludable;vegetariano
+tacos_pastor.jpg,Taquería El Nopal,Tacos al Pastor,tacos,Tacos mexicanos,mexicano;cerdo
+nachos_supremos.jpg,Taquería El Nopal,Nachos Supremos,nachos,Nachos con queso y guacamole,mexicano;queso
+burrito_res.jpg,Taquería El Nopal,Burrito de Res,breakfast_burrito,Burrito relleno,mexicano;carne
+churros.jpg,Taquería El Nopal,Churros con Chocolate,churros,Churros con azúcar,postre;frito;vegetariano
+torta_chocolate.jpg,Dulce Nevado,Torta de Chocolate,chocolate_cake,Porción de torta de chocolate,postre;chocolate
+cheesecake_maracuya.jpg,Dulce Nevado,Cheesecake de Maracuyá,cheesecake,Porción de cheesecake,postre;queso
+helado_cafe.jpg,Dulce Nevado,Helado de Café,ice_cream,Helado en copa,postre;helado;café
+waffle_frutos_rojos.jpg,Dulce Nevado,Waffle con Frutos Rojos,waffles,Waffle con frutas,postre;frutas
+alitas_bbq.jpg,Pollo Crocante del Ruiz,Alitas BBQ,chicken_wings,Alitas de pollo en salsa,pollo;alitas
+alitas_picantes.jpg,Pollo Crocante del Ruiz,Alitas Picantes,chicken_wings,Alitas de pollo picantes,pollo;alitas;picante

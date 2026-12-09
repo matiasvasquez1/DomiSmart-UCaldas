@@ -1,0 +1,15 @@
+Menú de Pizzería Nonna Lucía
+
+Pizzas al horno de leña y pastas caseras con recetas italianas.
+
+PIZZAS
+Pizza Margarita (vegetariano): Salsa de tomate italiana, mozzarella fresca y albahaca, horneada en horno de leña. Precio: $32.000 en la Sede Palermo y $33.000 en la Sede Milán.
+Pizza Pepperoni: Salsa de tomate, mozzarella y abundante pepperoni. Precio: $36.000 en la Sede Palermo y $37.000 en la Sede Milán.
+Pizza Cuatro Quesos (vegetariano): Mozzarella, parmesano, queso azul y queso campesino sobre base blanca. Precio: $39.000 en la Sede Palermo y $40.000 en la Sede Milán.
+
+PASTAS
+Lasaña Boloñesa: Capas de pasta con carne de res en salsa boloñesa, bechamel y gratinado de parmesano. Precio: $29.000 en la Sede Palermo y $29.000 en la Sede Milán.
+Espagueti Carbonara: Espagueti con tocineta, yema de huevo, parmesano y pimienta negra; sin crema de leche, como la receta romana. Precio: $27.000 en la Sede Palermo y $28.000 en la Sede Milán.
+
+POSTRES
+Tiramisú (vegetariano): Bizcocho de soletilla empapado en café, crema de mascarpone y cacao. Precio: $14.000 en la Sede Palermo y $14.000 en la Sede Milán.

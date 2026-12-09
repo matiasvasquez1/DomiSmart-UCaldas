@@ -1,0 +1,15 @@
+Menú de Taquería El Nopal
+
+Tacos, burritos y antojitos mexicanos con salsas hechas en casa.
+
+COMIDA MEXICANA
+Tacos al Pastor: Tres tacos de cerdo marinado al pastor con piña, cebolla y cilantro en tortilla de maíz. Precio: $22.000 en la Sede La Enea.
+Burrito de Res: Tortilla de harina con carne de res, frijoles, arroz, queso y pico de gallo. Precio: $25.000 en la Sede La Enea.
+Quesadilla de Champiñones (vegetariano): Tortilla de harina con queso Oaxaca y champiñones salteados. Precio: $18.000 en la Sede La Enea.
+Tacos de Coliflor (vegetariano): Tres tacos de coliflor asada con salsa de chile chipotle, de picante alto. Precio: $20.000 en la Sede La Enea.
+
+ENTRADAS
+Nachos Supremos: Totopos con frijoles, queso fundido, guacamole, crema agria, jalapeños y carne molida. Precio: $23.000 en la Sede La Enea.
+
+POSTRES
+Churros con Chocolate (vegetariano): Seis churros con azúcar y canela, acompañados de salsa de chocolate. Precio: $11.000 en la Sede La Enea.

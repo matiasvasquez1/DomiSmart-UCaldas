@@ -1,0 +1,21 @@
+tipo,pregunta,respuesta_esperada
+promocion,¿Qué promoción tiene Burger Volcán los martes y en qué sede aplica?,"Burger Volcán tiene un 2×1 en hamburguesas los martes, en la Hamburguesa Clásica y la Hamburguesa Volcán Doble (50 % de descuento en cada unidad). Es válido solo en la Sede Cable y no es acumulable con otras promociones."
+promocion,¿Qué descuento hay en la Pizzería Nonna Lucía los jueves?,"Los jueves hay 20 % de descuento en la Lasaña Boloñesa y el Espagueti Carbonara, en las sedes Palermo y Milán."
+promocion,¿Dónde y qué día puedo pedir alitas al 2×1?,"En Pollo Crocante del Ruiz, los lunes, solo en la Sede Cuba de Pereira: las Alitas BBQ y las Alitas Picantes van al 2×1 (50 % de descuento en cada orden)."
+promocion,¿Qué descuento tienen los tacos en la Taquería El Nopal y qué día aplica?,Los jueves hay $5.000 de descuento en cada orden de Tacos al Pastor o de Tacos de Coliflor.
+promocion,¿La promoción de la bandeja paisa aplica en todas las sedes de Sabor Paisa Express?,No. El 15 % de descuento en la Bandeja Paisa de los lunes es válido solo en la Sede Chipre.
+descripcion,¿El Pad Thai de Wok Bambú es apto para alguien alérgico al maní?,No. El Pad Thai de Pollo lleva maní triturado.
+descripcion,¿La carbonara de Nonna Lucía lleva crema de leche?,"No. El Espagueti Carbonara sigue la receta romana, sin crema de leche: lleva tocineta, yema de huevo, parmesano y pimienta negra."
+descripcion,¿Qué platos veganos ofrece Verde Vivo?,"El Bowl Vegano de Tofu y el Brownie Vegano, que no tienen ningún ingrediente de origen animal."
+descripcion,¿Qué tan picantes son los tacos de coliflor?,Los Tacos de Coliflor llevan salsa de chile chipotle de picante alto.
+descripcion,¿Con qué se acompaña el pollo asado de Pollo Crocante del Ruiz?,"El Pollo Asado Entero se asa al carbón y viene con papas saladas, arepas y ensalada."
+precio,¿Cuánto cuesta la Hamburguesa Volcán Doble en cada sede?,Cuesta $28.900 en la Sede Cable y $27.900 en la Sede Centro.
+precio,¿Cuánto vale la Pizza Cuatro Quesos?,Vale $39.000 en la Sede Palermo y $40.000 en la Sede Milán.
+precio,¿Qué postre de Dulce Nevado cuesta menos de $10.000?,"Las Obleas con Arequipe, a $8.000 en las dos sedes."
+precio,¿Cuál es el plato más económico de Sabor Paisa Express?,"La Mazamorra con Bocadillo, a $7.000 en las dos sedes."
+hibrida,"Vivo en Chipre, ¿qué restaurantes me llevan domicilio y cuál es el envío más barato?","Llevan domicilio a Chipre: Burger Volcán (Sede Cable, $6.500), Sabor Paisa Express (Sede Centro, $4.500, y Sede Chipre, $3.000), Dulce Nevado (Sede Chipre, $3.000) y Pollo Crocante del Ruiz (Sede Centro, $4.500). Los envíos más baratos son de $3.000: Sabor Paisa Express Sede Chipre y Dulce Nevado Sede Chipre."
+hibrida,"Quiero algo vegetariano y picante con entrega en La Enea, ¿qué me recomiendan?","Los Tacos de Coliflor de la Taquería El Nopal (Sede La Enea): son vegetarianos, llevan salsa de chipotle de picante alto, cuestan $20.000 y el envío a La Enea vale $3.000, con 20 minutos estimados."
+hibrida,¿Qué plato asiático lleva maní y cuánto cuesta el envío a Laureles?,"El Pad Thai de Pollo de Wok Bambú ($29.000) lleva maní. Wok Bambú (Sede Cable) envía a Laureles por $4.500, en unos 30 minutos."
+general,¿Cómo se calcula el costo de envío en DomiSmart?,"Depende de la sede que prepara el pedido y de la zona de entrega; una misma zona puede tener costos distintos según la sede, y el costo queda fijo al hacer el pedido."
+general,¿Se pueden acumular dos promociones en el mismo plato?,"No. Cada plato admite como máximo una promoción, que debe estar vigente el día del pedido y valer en la sede que lo prepara."
+general,¿Qué restaurante tiene sedes en Pereira?,"Pollo Crocante del Ruiz, con la Sede Cuba en Pereira (además de su Sede Centro en Manizales)."

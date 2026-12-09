@@ -1,0 +1,15 @@
+Preguntas frecuentes de DomiSmart
+
+DomiSmart es un asistente que ayuda a encontrar comida a domicilio en Manizales y Pereira. Las respuestas se basan únicamente en el catálogo registrado de restaurantes, sedes, platos y promociones.
+
+¿Cómo se calcula el costo de envío? El costo de envío depende de la sede que prepara el pedido y de la zona de entrega. Una misma zona puede tener costos distintos según la sede. El costo queda fijo en el momento de hacer el pedido.
+
+¿Cuánto tarda un domicilio? Cada sede informa un tiempo estimado por zona, entre 20 y 45 minutos. Es una estimación y puede variar con el clima o el tráfico.
+
+¿Puedo pedir de una sede que no cubre mi zona? No. Un pedido solo se puede crear desde una sede que tenga cobertura en la zona de entrega.
+
+¿Las promociones se pueden acumular? No. Cada plato admite como máximo una promoción, y la promoción debe estar vigente el día del pedido y valer en la sede que lo prepara.
+
+¿El precio puede cambiar después de pedir? No. El precio de cada plato queda guardado en el pedido con el valor vigente en el momento de la compra, aunque el restaurante lo cambie después.
+
+¿Cómo sé si un plato es vegetariano? Los platos vegetarianos están marcados en cada menú con la palabra vegetariano. Los platos veganos lo indican en su descripción.
