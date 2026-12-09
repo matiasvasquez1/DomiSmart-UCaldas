@@ -15,7 +15,7 @@ Las pruebas citadas están en `pruebas/pruebas_restricciones.sql` (todas deben s
 | 4b | Resultado apuntaba al documento completo y no al fragmento | `resultados.id_chunk → embeddings_texto`. FK compuesta con `estrategia_chunking`: una consulta no puede registrar fragmentos de otra estrategia | `schema.sql` §6 | Pruebas 11 y 12 |
 | 4c | Línea Consulta–Resultado detrás de Embeddings_Texto | ERD rehecho en tres diagramas sin cruces sobre las tablas | `diagramas/` | Ver PNG |
 | 5 | Modelo en inglés sobre corpus en español | Base multilingüe: `paraphrase-multilingual-MiniLM-L12-v2` (384) y `clip-ViT-B-32-multilingual-v1` (512, alineado con CLIP imagen). El esquema no cambió de dimensiones | Notebook §1 | — |
-| 6 | Falta fijar LLM y temperatura | `consultas` guarda `modelo_llm`, `temperatura` y `k` (CHECK de rangos). Se usa Groq `llama-3.1-8b-instant`, temperatura 0, k = 5 | `schema.sql` §6, notebook §0 | Prueba 13 |
+| 6 | Falta fijar LLM y temperatura | `consultas` guarda `modelo_llm`, `temperatura` y `k` (CHECK de rangos). Se usa Groq `openai/gpt-oss-20b` (reemplazo oficial de `llama-3.1-8b-instant`, retirado por Groq en agosto de 2026), temperatura 0, k = 5; juez de RAGAS `openai/gpt-oss-120b` | `schema.sql` §6, notebook §0 | Prueba 13 |
 | 7 | 10 preguntas es poco | El experimento usa las **20** preguntas con ground truth (incluye las 10 que pide el enunciado) | `datos/preguntas.csv` | Notebook §8 |
 
 ## Lo que no cambió (y por qué)
